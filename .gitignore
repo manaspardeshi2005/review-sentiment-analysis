@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+
+.env
+*.log
+*.db
+*.sqlite
+
+data/raw/
+
+.DS_Store
+Thumbs.db
